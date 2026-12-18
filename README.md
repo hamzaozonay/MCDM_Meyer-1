@@ -1,4 +1,4 @@
-# Meta-Sezgisel Algoritmaların Başarı Ölçütlerinin Ağırlıklandırılması — Meyer-1 Modeli
+# MCDM_Meyer-1 — Meta-Sezgisel Algoritmaların Başarı Ölçütlerinin Ağırlıklandırılması — Meyer-1 Modeli
 
 Ankara Üniversitesi Fen Fakültesi İstatistik Bölümü · **İST451 Özel Konu Dersi** poster çalışmasının kodları.
 
