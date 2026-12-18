@@ -16,7 +16,7 @@ $$Y=\frac{\beta_1\beta_3 x_1}{1+\beta_1 x_1+\beta_2 x_2}+\varepsilon$$
 
 | Dosya | İçerik |
 |---|---|
-| `Meyer1.ipynb` | 24 ağırlıklandırma yöntemi (8 nesnel, 9 öznel, 7 hibrit), grafikler ve yorumlar |
+| `Meyer1.ipynb` | 24 ağırlıklandırma yöntemi (8 nesnel, 9 öznel, 7 hibrit) ve posterdeki SOWIA (BWM+CRITIC); normalize karar matrisleri, grafikler ve yorumlar |
 | `Meyer_Veri.csv` | Karar matrisi: 11 algoritmanın başarı ölçütleri (posterdeki Çizelge 3) |
 
 ## Posterde kullanılan yöntemler
