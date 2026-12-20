@@ -1,6 +1,8 @@
 # MCDM_Meyer-1 — Meta-Sezgisel Algoritmaların Başarı Ölçütlerinin Ağırlıklandırılması — Meyer-1 Modeli
 
-[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hamzaozonay/MCDM_Meyer-1/blob/main/Meyer1_Poster.ipynb) — posterdeki 6 yöntemin defterini tarayıcıda çalıştırın (Google hesabı gerekir).
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hamzaozonay/MCDM_Meyer-1/blob/main/Meyer1.ipynb) — 24 yöntemin tamamını içeren `Meyer1.ipynb`'yi tarayıcıda çalıştırın (Google hesabı gerekir).
+
+[![Colab'da aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hamzaozonay/MCDM_Meyer-1/blob/main/Meyer1_Poster.ipynb) — yalnızca posterdeki 6 yöntem (`Meyer1_Poster.ipynb`).
 
 Ankara Üniversitesi Fen Fakültesi İstatistik Bölümü · **İST451 Özel Konu Dersi** poster çalışmasının kodları.
 
@@ -39,7 +41,7 @@ pip install numpy pandas matplotlib scipy jupyter
 jupyter notebook Meyer1.ipynb
 ```
 
-`Meyer_Veri.csv` not defteriyle aynı klasörde değilse `Meyer1_Poster.ipynb` veriyi bu depodan okur. Not defteri kriter yönlerini ve öznel yargıları sorar; Enter'a basmak varsayılan değerleri (yukarıdaki sıra ve oranlar) kabul eder.
+`Meyer_Veri.csv` not defteriyle aynı klasörde değilse defterler veriyi bu depodan okur. Not defteri kriter yönlerini ve öznel yargıları sorar; Enter'a basmak varsayılan değerleri (yukarıdaki sıra ve oranlar) kabul eder.
 
 ## Veri kaynağı
 
