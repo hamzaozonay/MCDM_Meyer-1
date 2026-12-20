@@ -51,3 +51,4 @@ Algoritma sonuçları, aynı veri setlerinin kullanıldığı tez çalışmasın
 ## Ekip
 
 Muhammed Hamza ÖZONAY · Efe Burak IŞIKSOY · Caner ŞAHİN
+Danışman: Prof. Dr. Özlem TÜRKŞEN
