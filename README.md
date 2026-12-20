@@ -26,19 +26,20 @@ $$Y=\frac{\beta_1\beta_3 x_1}{1+\beta_1 x_1+\beta_2 x_2}+\varepsilon$$
 
 ## Posterde kullanılan yöntemler
 
-| Grup | Yöntem | Not defterindeki bölüm |
+| Grup | Yöntem | Not defterlerindeki başlık |
 |---|---|---|
-| Nesnel | CRITIC, PSI, CILOS | `## CRITIC`, `## PSI`, `## CILOS` |
-| Öznel | BWM, LBWA | `## BWM`, `## LBWA` |
-| Hibrit | SOWIA (BWM + CRITIC, α = 0.5; eşik α* ≈ 0.55) | `## SOWIA (BWM+CRITIC)` |
+| Nesnel | CRITIC, PSI, CILOS | CRITIC · Nesnel, PSI · Nesnel, CILOS · Nesnel |
+| Öznel | BWM, LBWA | BWM · Öznel, LBWA · Öznel |
+| Hibrit | SOWIA (BWM + CRITIC, α = 0.5; eşik α* ≈ 0.55) | SOWIA (BWM+CRITIC) · Hibrit |
 
-Not defterinde posterde yer almayan diğer yöntemler de (MEREC, Entropi, PCA, SD, SV, DEMATEL, FUCOM, AHP, ROC, SMART, SWARA, PIPRECIA, IDOCRIW …) karşılaştırma için bulunmaktadır.
+`Meyer1.ipynb`'de posterde yer almayan diğer yöntemler de (MEREC, Entropi, PCA, SD, SV, DEMATEL, FUCOM, AHP, ROC, SMART, SWARA, PIPRECIA, IDOCRIW …) karşılaştırma için bulunmaktadır.
 
 ## Çalıştırma
 
 ```bash
 pip install numpy pandas matplotlib scipy jupyter
-jupyter notebook Meyer1.ipynb
+jupyter notebook Meyer1.ipynb          # 24 yöntem
+jupyter notebook Meyer1_Poster.ipynb   # posterdeki 6 yöntem
 ```
 
 `Meyer_Veri.csv` not defteriyle aynı klasörde değilse defterler veriyi bu depodan okur. Not defteri kriter yönlerini ve öznel yargıları sorar; Enter'a basmak varsayılan değerleri (yukarıdaki sıra ve oranlar) kabul eder.
